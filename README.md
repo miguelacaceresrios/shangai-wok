@@ -5,7 +5,7 @@
  
 ## 1. Contexto
  
-- **Cliente:** Shan Ghai, restaurante de comida asiática (sushi, wok, ramen, mariscos) en Saravena, Arauca.
+- **Cliente:** Shan Ghai, restaurante de comida asiática (sushi, wok, ramen, mariscos)
 - **Punto de partida:** la web actual (`shangaiwok.com`, hecha por "parcecode") tiene el dominio mal escrito y una carta confusa. El dominio correcto, `shanghaiwok.com`, estaba a la venta en GoDaddy por USD 1.499 (dato de octubre 2026; verificar).
 - **Encargo original:** 2–3 propuestas de diseño para presentar, con menú simple: categorías arriba y carta/carrusel debajo. Después se ajustaría pedidos/contacto, idealmente conectado a WordPress para ver pedidos en un equipo de cocina.
 - **Material real usado:** foto de la fachada (puerta roja laqueada, ventanas doradas, farol) y los horarios reales del local.
